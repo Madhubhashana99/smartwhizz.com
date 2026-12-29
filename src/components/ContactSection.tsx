@@ -82,25 +82,29 @@ export function ContactSection() {
     setSubmitting(true);
     setSubmitError(null);
 
+    const controller = new AbortController();
+    const timeoutId = window.setTimeout(() => controller.abort(), 20000);
+
     try {
+      const formData = new FormData();
+      formData.append('name', values.name.trim());
+      formData.append('email', values.email.trim());
+      formData.append('phone', values.phone.trim() || 'Not provided');
+      formData.append('service', values.scope);
+      formData.append('message', values.message.trim());
+      formData.append('_subject', `New Inquiry: ${values.scope} — ${values.name.trim()}`);
+      formData.append('_replyto', values.email.trim());
+      formData.append('_template', 'table');
+
       const response = await fetch(
         'https://formsubmit.co/ajax/8c2cbb5577e463016851be26dd513b62',
         {
           method: 'POST',
           headers: {
-            'Content-Type': 'application/json',
             Accept: 'application/json',
           },
-          body: JSON.stringify({
-            name: values.name.trim(),
-            email: values.email.trim(),
-            phone: values.phone.trim() || 'Not provided',
-            service: values.scope,
-            message: values.message.trim(),
-            _subject: `New Inquiry: ${values.scope} — ${values.name.trim()}`,
-            _replyto: values.email.trim(),
-            _template: 'table',
-          }),
+          body: formData,
+          signal: controller.signal,
         },
       );
 
@@ -108,12 +112,24 @@ export function ContactSection() {
         throw new Error('Failed to send inquiry.');
       }
 
+      const data = await response.json().catch(() => null);
+      if (data && (data.success === false || data.success === 'false')) {
+        throw new Error(data.message || 'Failed to send inquiry.');
+      }
+
       setSubmitted(true);
-    } catch {
-      setSubmitError(
-        'Could not send the email right now. Please try again or reach us directly on WhatsApp.',
-      );
+    } catch (err) {
+      if (err instanceof DOMException && err.name === 'AbortError') {
+        setSubmitError(
+          'The request took too long to confirm. Your inquiry may still have been delivered—if needed, please also reach us on WhatsApp.',
+        );
+      } else {
+        setSubmitError(
+          'Could not send the email right now. Please try again or reach us directly on WhatsApp.',
+        );
+      }
     } finally {
+      window.clearTimeout(timeoutId);
       setSubmitting(false);
     }
   };
