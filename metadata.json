@@ -1,0 +1,6 @@
+{
+  "name": "Kardon Systems",
+  "description": "Enterprise software engineering, cloud infrastructure, and interactive 3D web platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
