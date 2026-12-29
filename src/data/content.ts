@@ -129,5 +129,5 @@ export const CONTACT_INFO = {
   whatsappHref: 'https://wa.me/94787513020',
   location: 'Colombo, Sri Lanka',
   facebookLabel: 'SmartWhizz Solutions',
-  facebookHref: 'https://www.facebook.com/search/top?q=SmartWhizz%20Solutions',
+  facebookHref: 'https://www.facebook.com/profile.php?id=61574850454863',
 } as const;
