@@ -103,6 +103,7 @@ export default function App() {
         {/* 1. HERO SECTION */}
         <section
           id="hero"
+          aria-labelledby="hero-heading"
           className="relative flex min-h-[100dvh] flex-col justify-center pt-20 pb-14 sm:pt-28 sm:pb-20 lg:pt-32"
         >
           <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-10">
@@ -119,7 +120,10 @@ export default function App() {
                 <p className="text-xs sm:text-sm font-medium text-[#DC2626]">
                   Your Digital Solutions Partner
                 </p>
-                <h1 className="mt-3 sm:mt-4 font-display text-[clamp(2.1rem,5vw,4.15rem)] font-bold leading-[1.07] tracking-[-0.03em] text-[#0B0B0D]">
+                <h1
+                  id="hero-heading"
+                  className="mt-3 sm:mt-4 font-display text-[clamp(2.1rem,5vw,4.15rem)] font-bold leading-[1.07] tracking-[-0.03em] text-[#0B0B0D]"
+                >
                   Turning Ideas Into Digital Solutions
                 </h1>
                 <p className="mt-4 sm:mt-6 max-w-xl text-sm leading-relaxed text-[#52525B] sm:text-lg">
@@ -171,6 +175,7 @@ export default function App() {
         {/* 2. ABOUT US SECTION */}
         <section
           id="about"
+          aria-labelledby="about-heading"
           className="relative border-t border-[#E4E4E7] bg-white/92 sm:bg-white/88 py-16 sm:py-24 lg:py-32"
         >
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
@@ -179,7 +184,10 @@ export default function App() {
                 <p className="text-xs font-medium text-[#DC2626]">
                   About SmartWhizz Solutions
                 </p>
-                <h2 className="mt-3 text-2xl font-semibold tracking-tight text-[#0B0B0D] sm:text-4xl">
+                <h2
+                  id="about-heading"
+                  className="mt-3 text-2xl font-semibold tracking-tight text-[#0B0B0D] sm:text-4xl"
+                >
                   Empowering Ideas Through Technology
                 </h2>
                 <div className="mt-6 border-t border-[#E4E4E7] pt-6 text-sm text-[#52525B]">
@@ -227,13 +235,17 @@ export default function App() {
         {/* 3. OUR SERVICES SECTION (01–05) */}
         <section
           id="services"
+          aria-labelledby="services-heading"
           className="relative border-t border-[#E4E4E7] bg-white/94 sm:bg-white/90 py-16 sm:py-24 lg:py-32"
         >
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
             <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between md:gap-6">
               <div className="max-w-2xl">
                 <p className="text-xs font-medium text-[#DC2626]">Our Services</p>
-                <h2 className="mt-3 text-2xl font-semibold tracking-tight text-[#0B0B0D] sm:text-4xl">
+                <h2
+                  id="services-heading"
+                  className="mt-3 text-2xl font-semibold tracking-tight text-[#0B0B0D] sm:text-4xl"
+                >
                   What We Do
                 </h2>
                 <p className="mt-3 text-sm sm:text-base leading-relaxed text-[#52525B]">
@@ -295,12 +307,16 @@ export default function App() {
         {/* 4. WHY CHOOSE US SECTION */}
         <section
           id="why-us"
+          aria-labelledby="why-us-heading"
           className="relative border-t border-[#E4E4E7] bg-white/92 sm:bg-white/88 py-16 sm:py-24 lg:py-32"
         >
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
             <div className="max-w-2xl">
               <p className="text-xs font-medium text-[#DC2626]">Why Choose Us?</p>
-              <h2 className="mt-3 text-2xl font-semibold tracking-tight text-[#0B0B0D] sm:text-4xl">
+              <h2
+                id="why-us-heading"
+                className="mt-3 text-2xl font-semibold tracking-tight text-[#0B0B0D] sm:text-4xl"
+              >
                 Why Work With SmartWhizz Solutions?
               </h2>
               <p className="mt-3 text-sm sm:text-base leading-relaxed text-[#52525B]">
@@ -332,6 +348,7 @@ export default function App() {
         {/* 5. OUR WORKING PROCESS SECTION (01–05) */}
         <section
           id="process"
+          aria-labelledby="process-heading"
           className="relative border-t border-[#E4E4E7] bg-white/88 sm:bg-white/82 py-16 sm:py-24 lg:py-32"
         >
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
@@ -339,7 +356,10 @@ export default function App() {
               <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between md:gap-6">
                 <div className="max-w-2xl">
                   <p className="text-xs font-medium text-[#DC2626]">Our Working Process</p>
-                  <h2 className="mt-3 text-2xl font-semibold tracking-tight text-white sm:text-4xl">
+                  <h2
+                    id="process-heading"
+                    className="mt-3 text-2xl font-semibold tracking-tight text-white sm:text-4xl"
+                  >
                     How We Work
                   </h2>
                 </div>
@@ -388,11 +408,17 @@ export default function App() {
         </section>
 
         {/* 6. CALL TO ACTION SECTION */}
-        <section className="relative border-t border-[#E4E4E7] bg-white/92 py-16 sm:py-20">
+        <section
+          aria-labelledby="cta-heading"
+          className="relative border-t border-[#E4E4E7] bg-white/92 py-16 sm:py-20"
+        >
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
             <div className="flex flex-col items-start justify-between gap-8 rounded-xl border border-[#E4E4E7] bg-[#F5F5F7]/90 p-6 sm:p-10 lg:flex-row lg:items-center lg:p-12">
               <div className="max-w-2xl">
-                <h2 className="text-2xl font-semibold tracking-tight text-[#0B0B0D] sm:text-4xl">
+                <h2
+                  id="cta-heading"
+                  className="text-2xl font-semibold tracking-tight text-[#0B0B0D] sm:text-4xl"
+                >
                   Have an Idea? Let&apos;s Make It Happen!
                 </h2>
                 <p className="mt-3 text-sm sm:text-base leading-relaxed text-[#52525B]">
@@ -429,6 +455,10 @@ export default function App() {
                   <img
                     src="/assets/aistudio/Logo_2aa3ef94.jpg"
                     alt="SmartWhizz Solutions logo"
+                    width={124}
+                    height={36}
+                    loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-cover object-center"
                   />
                 </div>

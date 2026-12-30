@@ -53,6 +53,9 @@ export function Header({ activeSection, onNavigate }: HeaderProps) {
           <img
             src="/assets/aistudio/Logo_2aa3ef94.jpg"
             alt="SmartWhizz logo"
+            width={136}
+            height={40}
+            decoding="async"
             className="h-full w-full object-cover object-center"
           />
         </a>

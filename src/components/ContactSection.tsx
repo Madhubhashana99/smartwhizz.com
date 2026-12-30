@@ -150,6 +150,7 @@ export function ContactSection() {
   return (
     <section
       id="contact"
+      aria-labelledby="contact-heading"
       className="relative z-10 border-t border-[#E4E4E7] bg-white/94 py-16 sm:py-24 lg:py-32"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
@@ -157,7 +158,10 @@ export function ContactSection() {
           {/* Left column: Official contact channels */}
           <div className="lg:col-span-5">
             <p className="text-xs font-medium text-[#DC2626]">Contact Us</p>
-            <h2 className="mt-3 text-2xl font-semibold tracking-tight text-[#0B0B0D] sm:text-4xl">
+            <h2
+              id="contact-heading"
+              className="mt-3 text-2xl font-semibold tracking-tight text-[#0B0B0D] sm:text-4xl"
+            >
               Let&apos;s Talk About Your Project
             </h2>
             <p className="mt-4 max-w-md text-sm sm:text-base leading-relaxed text-[#52525B]">

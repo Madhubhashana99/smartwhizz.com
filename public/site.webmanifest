@@ -1,0 +1,21 @@
+{
+  "name": "SmartWhizz Solutions",
+  "short_name": "SmartWhizz",
+  "description": "IT consulting and digital services in Sri Lanka. Web development, mobile applications, custom software, academic technical support, and digital branding.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#DC2626",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/assets/aistudio/Logo_2aa3ef94.jpg",
+      "sizes": "500x500",
+      "type": "image/jpeg"
+    }
+  ]
+}
